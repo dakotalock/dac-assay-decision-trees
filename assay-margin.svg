@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" role="img" aria-labelledby="title desc">
+<title id="title">When the targeted pool distinguishes the two decisions</title>
+<desc id="desc">At plus or minus 0.01 standard mL readings up through 16.08 are non-improving and readings from 16.09 improve. At plus or minus 0.02 the two ranges overlap.</desc>
+<rect width="720" height="270" rx="12" fill="#eef4f2"/>
+<g font-family="system-ui,sans-serif" fill="#132b29">
+<text x="24" y="36" font-size="21" font-weight="bold">Targeted pool: the guard gap matters</text>
+<text x="24" y="62" font-size="14">Synthetic example · observed CO₂ (standard mL) · interval ends inclusive</text>
+<text x="24" y="112" font-size="15">±0.01</text><text x="24" y="178" font-size="15">±0.02</text>
+<text x="76" y="238" font-size="14" fill="#965027">■ No strict improvement</text>
+<text x="294" y="238" font-size="14" fill="#106055">■ Improves</text>
+<text x="451" y="238" font-size="14" fill="#563770">■ Both compatible</text>
+<g fill="none" stroke-linecap="round" stroke-width="9">
+<path d="M140 105H350 M140 171H390" stroke="#af6636"/>
+<path d="M390 105H610 M350 171H610" stroke="#148471"/>
+<path d="M350 171H390" stroke="#744f91"/>
+</g>
+<g text-anchor="middle" font-size="14"><text x="350" y="133">16.08</text><text x="390" y="133">16.09</text>
+<text x="350" y="202">16.08</text><text x="390" y="202">16.09</text></g>
+</g></svg>
